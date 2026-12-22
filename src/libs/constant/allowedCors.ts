@@ -4,5 +4,5 @@ export const allowedOrigins: string[] = [
   'https://abdimas-dipsy-fe.vercel.app',
   'https://app.survey-cibiruwetan.org',
   'https://dipsy-almutazam.chevalierlabsas.org',
-  'https://api-dipsy-al-mutazam.jagakesehatan.com',
+  'https://dipsy-al-mutazam.jagakesehatan.com',
 ]
