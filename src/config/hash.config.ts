@@ -1,11 +1,13 @@
-import argon2 from 'argon2'
+import bcrypt from 'bcrypt'
+
+const SALT_ROUNDS = 10
 
 export default class Hashing {
   async hash(password: string): Promise<string> {
-    return await argon2.hash(password)
+    return await bcrypt.hash(password, SALT_ROUNDS)
   }
 
   async verify(hash: string, password: string): Promise<boolean> {
-    return await argon2.verify(hash, password)
+    return await bcrypt.compare(password, hash)
   }
 }
